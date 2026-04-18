@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيق المفردات التفاعلي - السحب والإفلات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="sparkles"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="container">
+  <div class="topbar">
+    <div class="brand"><div class="logo">📚</div><div>تطبيق المفردات التفاعلي</div></div>
+    <nav class="nav"><a href="index.html" class="">الرئيسية</a>
+<a href="dictionary.html" class="">القاموس</a>
+<a href="quiz.html" class="">المعنى الصحيح</a>
+<a href="drag.html" class="active">السحب والإفلات</a>
+<a href="teachers.html" class="">المعلمات</a>
+<a href="about.html" class="">عن التطبيق</a></nav>
+  </div>
+  
+<section class="hero">
+  <div class="badge">🧩 لعبة السحب والإفلات</div>
+  <h1>اسحبي الكلمة إلى معناها الصحيح</h1>
+  <p class="subtitle">
+    اسحبي الكلمة من الأعلى وضعيها في المكان المناسب أمام معناها الصحيح.
+    عند الإجابة الصحيحة سيثبت الاختيار، وعند الخطأ يمكنك المحاولة مرة أخرى.
+  </p>
+</section>
+
+<div class="grid">
+  <section class="card">
+    <h2>الكلمات</h2>
+    <div id="dragWords" class="drag-words"></div>
+    <div class="actions">
+      <button class="btn btn-primary" onclick="initDragGame()">إعادة اللعبة</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>المعاني</h2>
+    <div id="dropZones" class="drop-zone"></div>
+    <div id="dragProgress" class="drag-progress"></div>
+  </section>
+</div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

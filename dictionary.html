@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيق المفردات التفاعلي - القاموس</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="sparkles"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="container">
+  <div class="topbar">
+    <div class="brand"><div class="logo">📚</div><div>تطبيق المفردات التفاعلي</div></div>
+    <nav class="nav"><a href="index.html" class="">الرئيسية</a>
+<a href="dictionary.html" class="active">القاموس</a>
+<a href="quiz.html" class="">المعنى الصحيح</a>
+<a href="drag.html" class="">السحب والإفلات</a>
+<a href="teachers.html" class="">المعلمات</a>
+<a href="about.html" class="">عن التطبيق</a></nav>
+  </div>
+  
+<section class="hero">
+  <div class="badge">📖 القاموس</div>
+  <h1>صفحة القاموس</h1>
+  <p class="subtitle">
+    اكتبي الكلمة في مربع البحث، ثم اضغطي على زر البحث لتظهر لكِ
+    <span class="highlight">المعنى</span> و<span class="highlight">الضد</span> و<span class="highlight">مستوى الصعوبة</span>.
+  </p>
+</section>
+
+<div class="grid">
+  <section class="card">
+    <h2>البحث عن الكلمة</h2>
+    <div class="input-wrap">
+      <span>🔎</span>
+      <input id="wordInput" type="text" placeholder="اكتبي الكلمة هنا..." />
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="handleSearch()">بحث</button>
+      <button class="btn btn-secondary" onclick="clearResult()">مسح</button>
+    </div>
+
+    <div class="chips">
+      <div class="chip" onclick="fillWord('متفائل')">متفائل</div>
+      <div class="chip" onclick="fillWord('فطن')">فطن</div>
+      <div class="chip" onclick="fillWord('مهيب')">مهيب</div>
+      <div class="chip" onclick="fillWord('بليغ')">بليغ</div>
+      <div class="chip" onclick="fillWord('متقشف')">متقشف</div>
+    </div>
+
+    <div id="result" class="result">
+      <div class="result-box">
+        <div class="result-row"><strong>المعنى:</strong> <span id="meaning"></span></div>
+        <div class="result-row"><strong>الضد:</strong> <span id="opposite"></span></div>
+        <div class="result-row"><strong>مستوى الصعوبة:</strong> <span id="level"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>الكلمات المتاحة</h2>
+    <div id="wordList" class="word-grid"></div>
+  </section>
+</div>
+<p class="footer-note">يتضمن القاموس كلمات سهلة ومتوسطة وصعبة بعدد أكبر لدعم التعلم.</p>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

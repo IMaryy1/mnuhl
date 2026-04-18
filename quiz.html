@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيق المفردات التفاعلي - المعنى الصحيح</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="sparkles"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="container">
+  <div class="topbar">
+    <div class="brand"><div class="logo">📚</div><div>تطبيق المفردات التفاعلي</div></div>
+    <nav class="nav"><a href="index.html" class="">الرئيسية</a>
+<a href="dictionary.html" class="">القاموس</a>
+<a href="quiz.html" class="active">المعنى الصحيح</a>
+<a href="drag.html" class="">السحب والإفلات</a>
+<a href="teachers.html" class="">المعلمات</a>
+<a href="about.html" class="">عن التطبيق</a></nav>
+  </div>
+  
+<section class="hero">
+  <div class="badge">🎯 لعبة المعنى الصحيح</div>
+  <h1>اختاري المعنى الصحيح</h1>
+  <p class="subtitle">
+    ستظهر لكِ كلمات متنوعة من مستويات مختلفة، اختاري معناها الصحيح من بين الخيارات المتاحة حتى نهاية اللعبة.
+  </p>
+</section>
+
+<div class="grid">
+  <section class="card">
+    <div class="quiz-head">
+      <div class="score-badge">رقم السؤال: <span id="questionNo"></span></div>
+      <div class="score-badge">النتيجة: <span id="score">0</span></div>
+    </div>
+
+    <div id="quizWord" class="quiz-word"></div>
+    <div id="options" class="options"></div>
+    <div id="message" class="message"></div>
+
+    <div class="actions">
+      <button id="nextBtn" class="btn btn-primary" onclick="nextQuestion()" style="display:none;">التالي</button>
+      <button class="btn btn-secondary" onclick="startQuiz()">إعادة البدء</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>فائدة اللعبة</h2>
+    <ul class="list">
+      <li>تساعد على فهم معاني الكلمات من خلال الممارسة والتفاعل.</li>
+      <li>تتضمن عدداً أكبر من الأسئلة لزيادة الاستفادة.</li>
+      <li>تدعم التمييز بين الكلمات المتوسطة والصعبة.</li>
+    </ul>
+  </section>
+</div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
